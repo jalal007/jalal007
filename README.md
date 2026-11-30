@@ -49,79 +49,25 @@ I specialize in transforming UI/UX designs into scalable, responsive, and mainta
 
 A selection of my personal projects built with React.js, Next.js, JavaScript, and Tailwind CSS.
 
-### 1. CareerHub – Job Discovery Platform
-
-A modern job discovery platform that helps users explore job opportunities through search, filtering, sorting, and detailed job information.
-
-**Key Features**
-- Dynamic job listings and job details
-- Search, filtering, and sorting functionality
-- Similar job recommendations
-- Responsive and modern interface
-
-**Tech Stack:** Next.js 14 · React.js · JavaScript · Tailwind CSS · JSON
-
-🌐 **Live Demo:** [careerhub-jalal007.netlify.app](https://careerhub-jalal007.netlify.app/)  
-📂 **GitHub Repository:** [github.com/jalal007/career-hub](https://github.com/jalal007/career-hub)
-
----
-
-### 2. Pixora – Photography Sharing Platform
-
-A modern photography platform where users can upload, explore, and interact with photography content through an intuitive interface.
-
-**Key Features**
-- Photography upload and viewing
-- Image interaction and sharing
-- Like functionality
-- Multilingual interface (English & Bengali)
-- Responsive photography-focused UI
-
-**Tech Stack:** Next.js 14 · React.js · JavaScript · Tailwind CSS
-
-🌐 **Live Demo:** [pixora-jalal007.vercel.app](https://pixora-jalal007.vercel.app/en)  
-📂 **GitHub Repository:** [github.com/jalal007/pixora](https://github.com/jalal007/pixora)
-
----
-
-### 3. Letterform – Email Inbox Application
-
-A modern email inbox interface built with Next.js, featuring email listing, detailed email views, and an interactive modal-based experience.
-
-**Key Features**
-- Email listing and detail views
-- Dynamic routing with Next.js
-- Intercepting and parallel routes
-- Multilingual interface
-- Responsive inbox layout
-
-**Tech Stack:** Next.js 14 · React.js · JavaScript · Tailwind CSS
-
-🌐 **Live Demo:** [letterform-jalal007.vercel.app](https://letterform-jalal007.vercel.app/)  
-📂 **GitHub Repository:** [github.com/jalal007/letterform](https://github.com/jalal007/letterform)
-
----
-
-### 4. BentoSpend – Expense Management Application
+### 1. BentoSpend – Expense Management Application
 
 A modern expense management application designed to organize and track personal expenses with category-based filtering and state management.
 
 **Key Features**
 - Expense management and tracking
 - Category-based organization
-- Add and delete expenses
-- Global state management
-- Delete confirmation modal
+- Search & Filtering 
+- Add, edit and delete expenses
 - Responsive dashboard
 
-**Tech Stack:** React.js · JavaScript · Context API · useReducer · Tailwind CSS
+**Tech Stack:** React.js · JavaScript · Tailwind CSS
 
 🌐 **Live Demo:** [bentospend-jalal.vercel.app](https://bentospend-jalal.vercel.app/)  
 📂 **GitHub Repository:** [github.com/jalal007/bento-spend](https://github.com/jalal007/bento-spend)
 
 ---
 
-### 5. BookShelf – Book Discovery Application
+### 2. BookShelf – Book Discovery Application
 
 A book discovery and collection management application with interactive search, filtering, and personal shelf functionality.
 
@@ -137,6 +83,41 @@ A book discovery and collection management application with interactive search, 
 
 🌐 **Live Demo:** [bookshelf-jalal.vercel.app](https://bookshelf-jalal.vercel.app/)  
 📂 **GitHub Repository:** [github.com/jalal007/book-shelf](https://github.com/jalal007/book-shelf)
+
+---
+
+### 3. ProjectHub — Project Management Dashboard
+
+A modern Project Management Dashboard built with React JS. Users can create, edit, delete, search, filter, sort and manage projects dynamically while the Project Summary updates in real time.
+
+**Key Features**
+- create, edit & delete project
+- Search, filtering, and sorting functionality
+- Dynamic total budget calculation
+- Favorite / Unfavorite project
+- Project Summary
+
+**Tech Stack:** React.js · JavaScript · Tailwind CSS · JSON
+
+🌐 **Live Demo:** [projecthub-jalal.vercel.app/](https://projecthub-jalal.vercel.app/)  
+📂 **GitHub Repository:** [github.com/jalal007/project-hub](https://github.com/jalal007/project-hub)
+
+---
+
+### 4. Pixora – Photography Sharing Platform
+
+A modern photography platform where users can upload, explore, and interact with photography content through an intuitive interface.
+
+**Key Features**
+- Photography upload and viewing
+- Image interaction and sharing
+- Multilingual interface (English & Bengali)
+- Responsive photography-focused UI
+
+**Tech Stack:** Next.js · React.js · JavaScript · Tailwind CSS
+
+🌐 **Live Demo:** [pixora-jalal007.vercel.app](https://pixora-jalal007.vercel.app/en)  
+📂 **GitHub Repository:** [github.com/jalal007/pixora](https://github.com/jalal007/pixora)
 
 ---
 
