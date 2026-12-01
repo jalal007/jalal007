@@ -131,8 +131,7 @@ Production applications I've contributed to professionally:
 | 🎓 [Ghoori Learning](https://ghoorilearning.com) | Interactive e-learning platform |
 | 🌍 [Carnival Internet](https://carnival.com.bd) | Enterprise broadband and digital service portal |
 | 💬 [Carnival Care](https://carnivalcare.com) | Customer support and utility management system |
-| 🚀 [Agrani App](https://agrani-app.dotlines.com.sg) | Modern web application ecosystem |
-| 🌏 [CLTP Web](https://cltp-web.dotlines.com.sg) | Localized web platform |
+| 🌏 [CLTP Web](https://cltp.gov.bd/) | Localized web platform |
 
 ---
 
