@@ -129,9 +129,9 @@ Production applications I've contributed to professionally:
 |---|---|
 | 🌐 [Audra Security](https://audrasecurity.com) | Advanced digital security service platform |
 | 🎓 [Ghoori Learning](https://ghoorilearning.com) | Interactive e-learning platform |
-| 🌍 [Carnival Internet](https://carnival.com.bd) | Enterprise broadband and digital service portal |
-| 💬 [Carnival Care](https://carnivalcare.com) | Customer support and utility management system |
-| 🌏 [CLTP Web](https://cltp.gov.bd/) | Localized web platform |
+| 🌍 [Carnival Internet UK](https://carnivalinternet.co.uk/) | Enterprise broadband and digital service portal |
+| 🩺 [Carnival Care](https://carnivalcare.com) | Consultation, Diagnostic, Medicine, Doctor online support portal |
+| 🛡️ [Carnival Assure](https://carnivalassure.com.bd/) | Life & Health Insurance Service Provider |
 
 ---
 
